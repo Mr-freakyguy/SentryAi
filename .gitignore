@@ -1,8 +1,11 @@
 venv/
-*.pcap
+*pcap
 Prediction.txt
 sentryai.log
 __pycache__/
-*.pyc
+*pyc
+X_train_original_backup
+Y_train_original_backup
 X_train_original_backup.csv
+X-train_original_backup.csv
 Y_train_original_backup.csv
